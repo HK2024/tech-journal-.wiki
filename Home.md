@@ -1,7 +1,7 @@
 # Haroun's Tech Journal:
 ## Course journals:
 
- * [{NET-150}]
+ * [[NET-150]]
 
 
 ***
